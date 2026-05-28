@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Modelos Piper (descargables, no versionar)
+voices/*.onnx
+voices/*.onnx.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude Code local state
+.claude/
